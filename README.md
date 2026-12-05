@@ -22,5 +22,5 @@ Aplikasi web manajemen penyewaan kendaraan berbasis **Laravel 12** dengan tema a
 ## Cara Instalasi
 1. Clone repositori ini:
    ```bash
-   git clone [https://github.com/zoemars10/rental-kendaraan.git](https://github.com/zoemars10/rental-kendaraan.git)
-   cd rental-kendaraan
+   git clone [https://github.com/zoemars10/zus-salvatore-car.git](https://github.com/zoemars10/zus-salvatore-car.git)
+   cd zus-salvatore-car
